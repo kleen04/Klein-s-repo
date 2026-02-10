@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<head>
+    <title>Sample Mockup</title>
+    <style>
+        
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            margin: 0 auto;
+            background-color: #fff;   
+        }
+
+        
+        header {
+            background-color:mediumblue;
+            color: white;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-family:Verdana, Geneva, Tahoma, sans-serif;
+            font-size: 24px;
+            text-transform: uppercase;
+            font-weight:bold;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav a {
+            color: #ccc;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        nav .active {
+            color: white;
+            padding: 13px 23px;
+        }
+
+        
+        .topimage {
+            text-align:left;
+        }
+
+        .person img {
+            width: 100%;
+            max-height: 400px;
+            object-fit:cover;
+            display: block;
+        }
+
+        
+        .features {
+            display: flex;
+            padding: 40px;
+            gap: 30px;
+        }
+
+        .feature-item {
+            background-color: blue;
+            border: #333;
+            flex: 1;
+            border-radius: 6px;
+        }
+
+        .feature-item h3 {
+            color: yellow;
+            font-weight:bold;
+            margin-bottom: 15px;
+        }
+
+        .feature-img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border: 5px solid white; 
+        }
+
+        .feature-item p {
+            font-size: 13px;
+            color: white;
+            margin: 15px 0;
+        }
+
+        
+        .main-content {
+            display: flex;
+            padding: 0 40px 40px 40px;
+            gap: 50px;
+        }
+
+        .welcome-text {
+            flex: 2;
+        }
+
+        .welcome-text h2 {
+            font-weight: bolder;
+            color: mediumblue;
+            font-size: 28px;
+            margin-bottom: 5px;
+        }
+
+        .sidebar {
+            flex: 1;
+        }
+
+        .sidebar h3 {
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 10px;
+            color: #666;
+            font-weight: normal;
+        }
+
+        .sidebar ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .sidebar ul li {
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+            font-size: 14px;
+        }
+
+        .sidebar ul li::before {
+            content: "•";
+            color: #ccc;
+            margin-right: 10px;
+        }
+
+        
+        footer {
+            height: 50px;
+        }
+
+        .toptexth1 {
+            position: absolute; 
+            top: 40%; 
+            left: 28%; 
+            transform: translate(-50%, -50%);
+            color: white;
+            letter-spacing: -1px;
+            line-height: 1.1;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-size: 45px;
+            
+        }
+        .toptextp {
+            position: absolute; 
+            top: 52%; 
+            left: 25%; 
+            transform: translate(-50%, -50%);
+            color:black;
+            letter-spacing: -1px;
+            line-height: 1.1;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-size: 15px;
+            
+        }
+        .topbutton1 {
+            position: absolute; 
+            top: 61%; 
+            left: 18%; 
+            transform: translate(-50%, -50%);
+            letter-spacing: -1px;
+            line-height: 1.1;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-size: 20px;
+            color: white;  
+        }
+        .topbutton2 {
+            position: absolute; 
+            top: 61%; 
+            left: 32%; 
+            transform: translate(-50%, -50%);
+            letter-spacing: -1px;
+            line-height: 1.1;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-size: 20px;
+            color: white;  
+        }
+
+
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1><span style="color: yellow;">BE</span>ADVICES</h1>
+            <nav>
+                <ul>
+                    <li><a href="#">HOME</a></li>
+                    <li><a href="#">ABOUT</a></li>
+                    <li><a href="#">SERVICES</a></li>
+                    <li><a href="#">PORTFOLIO</a></li>
+                    <li><a href="#">NEWS</a></li>
+                    <li><a href="#">CONTACTS</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section class="topimage">
+            <img src="bg.jpg" alt="building" style="width: 100%";>
+            <h1 class="toptexth1" style="color:black;">THE <span style="color: yellow;"> EXPERT </span> GROWTH<br>FINANCIAL ADVICE</h1>
+            <p class="toptextp">Lorem ipsum dolor sit amet, consectetur adipiscing elit. <br> Vestibulum facilisis mi at dapibus pretium. Suspendisse potenti.</p>
+            <button class="topbutton1" style="background-color: darkblue;">GET STARTED NOW</button>
+            <button class="topbutton2" style="background-color:mediumblue;">LEARN MORE</button>
+        </section>
+
+        <section class="features">
+            <div class="feature-item">
+                <h3>We Innovate</h3>
+                <p>We believe that specialization is the key element to the success</p>
+            </div>
+            <div class="feature-item">
+                <h3>Performance</h3>
+                <p>We believe that specialization is the key element to the success</p>
+            </div>
+            <div class="feature-item">
+                <h3>A Full Service</h3>
+                <p>We believe that specialization is the key element to the success</p>
+            </div>
+        </section>
+
+        <hr style="margin: 0 40px; border: 0; border-top: 1px solid #eee;">
+
+        
+        
+        <footer>
+            <section class="main-content">
+            <div class="welcome-text">
+                <h2>We have 15 years experience & <br> We provided best solution for <br> grow your business</h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum facilisis mi at dapibus pretium. Suspendisse potenti. Quisque bibendum dolor non aliquam porttitor. Etiam dapibus arcu ac hendrerit sodales. Etiam sit amet auctor magna. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div>
+            <div class="sidebar">
+                <img src="bbg.png" alt="bottomimg">
+            </div>
+        </section>
+    </footer>
+    </div>
+
+</body>
+</html>
